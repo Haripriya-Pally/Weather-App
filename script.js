@@ -49,5 +49,11 @@ async function checkWeather(city){
 
 }
 searchButton.addEventListener("click", ()=>{
+    const city = searchBox.value.trim();
+
+    if (city === "") {
+        alert("Please enter a city name");
+        return;
+    }
     checkWeather(searchBox.value);
 })
